@@ -1,0 +1,5 @@
+# 错题系统依赖
+openai>=1.0.0
+pillow>=10.0.0
+reportlab>=4.0.0
+opencv-python>=4.8.0
